@@ -1,0 +1,722 @@
+[
+  {
+    "number": "#1",
+    "title": "The Architecture of Reliable Systems",
+    "author": "Arjun Mehta",
+    "price": "$34.99"
+  },
+  {
+    "number": "#2",
+    "title": "The Blue Eye",
+    "author": "Maya Krishnan",
+    "price": "$13.49"
+  },
+  {
+    "number": "#3",
+    "title": "Beyond the Test Boundary",
+    "author": "Daniel Carter",
+    "price": "$30.99"
+  },
+  {
+    "number": "#4",
+    "title": "The Automation Mindset",
+    "author": "Elena Brooks",
+    "price": "$47.49"
+  },
+  {
+    "number": "#5",
+    "title": "Engineering Without Guesswork",
+    "author": "Kavya Raman",
+    "price": "$26.99"
+  },
+  {
+    "number": "#6",
+    "title": "Secrets of the Distributed Web",
+    "author": "Marcus Reed",
+    "price": "$43.49"
+  },
+  {
+    "number": "#7",
+    "title": "The Debugging Journal",
+    "author": "Ananya Iyer",
+    "price": "$22.99"
+  },
+  {
+    "number": "#8",
+    "title": "The Last Deployment",
+    "author": "Sofia Bennett",
+    "price": "$39.49"
+  },
+  {
+    "number": "#9",
+    "title": "Building Better Pipelines",
+    "author": "Vikram Shah",
+    "price": "$18.99"
+  },
+  {
+    "number": "#10",
+    "title": "The Quiet Art of Testing",
+    "author": "Naomi Foster",
+    "price": "$35.49"
+  },
+  {
+    "number": "#11",
+    "title": "The Hidden API",
+    "author": "Rohan Kapoor",
+    "price": "$14.99"
+  },
+  {
+    "number": "#12",
+    "title": "Patterns of Resilient Software",
+    "author": "Claire Morgan",
+    "price": "$31.49"
+  },
+  {
+    "number": "#13",
+    "title": "The Cloud Between Us",
+    "author": "Ethan Cole",
+    "price": "$48.99"
+  },
+  {
+    "number": "#14",
+    "title": "The Locator Handbook",
+    "author": "Meera Nair",
+    "price": "$27.49"
+  },
+  {
+    "number": "#15",
+    "title": "Data Pipelines at Dawn",
+    "author": "Adrian Blake",
+    "price": "$44.99"
+  },
+  {
+    "number": "#16",
+    "title": "The CI/CD Field Guide",
+    "author": "Tara Wilson",
+    "price": "$23.49"
+  },
+  {
+    "number": "#17",
+    "title": "Engineering the Unexpected",
+    "author": "Neil Joseph",
+    "price": "$40.99"
+  },
+  {
+    "number": "#18",
+    "title": "The Secure Application",
+    "author": "Priya Menon",
+    "price": "$19.49"
+  },
+  {
+    "number": "#19",
+    "title": "A Practical Guide to Automation",
+    "author": "Lucas Grant",
+    "price": "$36.99"
+  },
+  {
+    "number": "#20",
+    "title": "The Modern Test Engineer",
+    "author": "Aisha Rahman",
+    "price": "$15.49"
+  },
+  {
+    "number": "#21",
+    "title": "The Browser Behind the Screen",
+    "author": "Arjun Mehta",
+    "price": "$32.99"
+  },
+  {
+    "number": "#22",
+    "title": "How to Draw Cartoons",
+    "author": "Daniel Carter",
+    "price": "$49.99"
+  },
+  {
+    "number": "#23",
+    "title": "The Art of Reliable APIs",
+    "author": "Maya Krishnan",
+    "price": "$28.99"
+  },
+  {
+    "number": "#24",
+    "title": "The Observability Handbook",
+    "author": "Elena Brooks",
+    "price": "$45.49"
+  },
+  {
+    "number": "#25",
+    "title": "Debugging Distributed Systems",
+    "author": "Kavya Raman",
+    "price": "$24.99"
+  },
+  {
+    "number": "#26",
+    "title": "The DevOps Compass",
+    "author": "Marcus Reed",
+    "price": "$41.49"
+  },
+  {
+    "number": "#27",
+    "title": "Testing Beyond the Happy Path",
+    "author": "Ananya Iyer",
+    "price": "$20.99"
+  },
+  {
+    "number": "#28",
+    "title": "The Pipeline Architect",
+    "author": "Sofia Bennett",
+    "price": "$37.49"
+  },
+  {
+    "number": "#29",
+    "title": "Cloud Systems in Practice",
+    "author": "Vikram Shah",
+    "price": "$16.99"
+  },
+  {
+    "number": "#30",
+    "title": "The Engineering Notebook",
+    "author": "Naomi Foster",
+    "price": "$33.49"
+  },
+  {
+    "number": "#31",
+    "title": "API Design for Real Systems",
+    "author": "Rohan Kapoor",
+    "price": "$12.99"
+  },
+  {
+    "number": "#32",
+    "title": "The Resilient Service",
+    "author": "Claire Morgan",
+    "price": "$29.49"
+  },
+  {
+    "number": "#33",
+    "title": "Data That Tells a Story",
+    "author": "Ethan Cole",
+    "price": "$46.99"
+  },
+  {
+    "number": "#34",
+    "title": "Mastering Web Automation",
+    "author": "Meera Nair",
+    "price": "$25.49"
+  },
+  {
+    "number": "#35",
+    "title": "The Reliability Playbook",
+    "author": "Adrian Blake",
+    "price": "$42.99"
+  },
+  {
+    "number": "#36",
+    "title": "Continuous Delivery Explained",
+    "author": "Tara Wilson",
+    "price": "$21.49"
+  },
+  {
+    "number": "#37",
+    "title": "The Secure Pipeline",
+    "author": "Neil Joseph",
+    "price": "$38.99"
+  },
+  {
+    "number": "#38",
+    "title": "Modern Authentication Patterns",
+    "author": "Priya Menon",
+    "price": "$17.49"
+  },
+  {
+    "number": "#39",
+    "title": "The Automation Field Guide",
+    "author": "Lucas Grant",
+    "price": "$34.99"
+  },
+  {
+    "number": "#40",
+    "title": "Quality Engineering in Practice",
+    "author": "Aisha Rahman",
+    "price": "$13.49"
+  },
+  {
+    "number": "#41",
+    "title": "Playwright Mastery",
+    "author": "Arjun Mehta",
+    "price": "$30.99"
+  },
+  {
+    "number": "#42",
+    "title": "The Test Data Handbook",
+    "author": "Maya Krishnan",
+    "price": "$47.49"
+  },
+  {
+    "number": "#43",
+    "title": "Building for Failure",
+    "author": "Daniel Carter",
+    "price": "$26.99"
+  },
+  {
+    "number": "#44",
+    "title": "The API Testing Workshop",
+    "author": "Elena Brooks",
+    "price": "$43.49"
+  },
+  {
+    "number": "#45",
+    "title": "Software That Survives",
+    "author": "Kavya Raman",
+    "price": "$22.99"
+  },
+  {
+    "number": "#46",
+    "title": "The Cloud Native Journey",
+    "author": "Marcus Reed",
+    "price": "$39.49"
+  },
+  {
+    "number": "#47",
+    "title": "The Automation Engineer's Journal",
+    "author": "Ananya Iyer",
+    "price": "$18.99"
+  },
+  {
+    "number": "#48",
+    "title": "Reliable Releases",
+    "author": "Sofia Bennett",
+    "price": "$35.49"
+  },
+  {
+    "number": "#49",
+    "title": "The Developer's Testing Companion",
+    "author": "Vikram Shah",
+    "price": "$14.99"
+  },
+  {
+    "number": "#50",
+    "title": "The Human Side of Software",
+    "author": "Naomi Foster",
+    "price": "$31.49"
+  },
+  {
+    "number": "#51",
+    "title": "Inside the HTTP Request",
+    "author": "Rohan Kapoor",
+    "price": "$48.99"
+  },
+  {
+    "number": "#52",
+    "title": "The Distributed Systems Notebook",
+    "author": "Claire Morgan",
+    "price": "$27.49"
+  },
+  {
+    "number": "#53",
+    "title": "Practical Data Engineering",
+    "author": "Ethan Cole",
+    "price": "$44.99"
+  },
+  {
+    "number": "#54",
+    "title": "The Browser Automation Handbook",
+    "author": "Meera Nair",
+    "price": "$23.49"
+  },
+  {
+    "number": "#55",
+    "title": "Designing for Observability",
+    "author": "Adrian Blake",
+    "price": "$40.99"
+  },
+  {
+    "number": "#56",
+    "title": "The Continuous Testing Guide",
+    "author": "Tara Wilson",
+    "price": "$19.49"
+  },
+  {
+    "number": "#57",
+    "title": "Security Testing Essentials",
+    "author": "Neil Joseph",
+    "price": "$36.99"
+  },
+  {
+    "number": "#58",
+    "title": "The Identity and Access Handbook",
+    "author": "Priya Menon",
+    "price": "$15.49"
+  },
+  {
+    "number": "#59",
+    "title": "Automation Patterns That Work",
+    "author": "Lucas Grant",
+    "price": "$32.99"
+  },
+  {
+    "number": "#60",
+    "title": "The Quality Engineering Playbook",
+    "author": "Aisha Rahman",
+    "price": "$49.99"
+  },
+  {
+    "number": "#61",
+    "title": "The Intelligent Test Suite",
+    "author": "Arjun Mehta",
+    "price": "$28.99"
+  },
+  {
+    "number": "#62",
+    "title": "The API Explorer",
+    "author": "Maya Krishnan",
+    "price": "$45.49"
+  },
+  {
+    "number": "#63",
+    "title": "Engineering the Edge Cases",
+    "author": "Daniel Carter",
+    "price": "$24.99"
+  },
+  {
+    "number": "#64",
+    "title": "The Test Automation Blueprint",
+    "author": "Elena Brooks",
+    "price": "$41.49"
+  },
+  {
+    "number": "#65",
+    "title": "Building Resilient Applications",
+    "author": "Kavya Raman",
+    "price": "$20.99"
+  },
+  {
+    "number": "#66",
+    "title": "Cloud Architecture Simplified",
+    "author": "Marcus Reed",
+    "price": "$37.49"
+  },
+  {
+    "number": "#67",
+    "title": "The Tester's Guide to Debugging",
+    "author": "Ananya Iyer",
+    "price": "$16.99"
+  },
+  {
+    "number": "#68",
+    "title": "Release Engineering Fundamentals",
+    "author": "Sofia Bennett",
+    "price": "$33.49"
+  },
+  {
+    "number": "#69",
+    "title": "Automation Design Patterns",
+    "author": "Vikram Shah",
+    "price": "$12.99"
+  },
+  {
+    "number": "#70",
+    "title": "The Software Reliability Guide",
+    "author": "Naomi Foster",
+    "price": "$29.49"
+  },
+  {
+    "number": "#71",
+    "title": "Exploring REST APIs",
+    "author": "Rohan Kapoor",
+    "price": "$46.99"
+  },
+  {
+    "number": "#72",
+    "title": "Systems That Scale",
+    "author": "Claire Morgan",
+    "price": "$25.49"
+  },
+  {
+    "number": "#73",
+    "title": "The Data Quality Handbook",
+    "author": "Ethan Cole",
+    "price": "$42.99"
+  },
+  {
+    "number": "#74",
+    "title": "Advanced Browser Automation",
+    "author": "Meera Nair",
+    "price": "$21.49"
+  },
+  {
+    "number": "#75",
+    "title": "The Observability Engineer",
+    "author": "Adrian Blake",
+    "price": "$38.99"
+  },
+  {
+    "number": "#76",
+    "title": "CI/CD for Modern Teams",
+    "author": "Tara Wilson",
+    "price": "$17.49"
+  },
+  {
+    "number": "#77",
+    "title": "Security by Design",
+    "author": "Neil Joseph",
+    "price": "$34.99"
+  },
+  {
+    "number": "#78",
+    "title": "Practical OAuth and Identity",
+    "author": "Priya Menon",
+    "price": "$13.49"
+  },
+  {
+    "number": "#79",
+    "title": "The Automation Architect",
+    "author": "Lucas Grant",
+    "price": "$30.99"
+  },
+  {
+    "number": "#80",
+    "title": "Engineering Quality at Scale",
+    "author": "Aisha Rahman",
+    "price": "$47.49"
+  },
+  {
+    "number": "#81",
+    "title": "The Tester's Mindset",
+    "author": "Arjun Mehta",
+    "price": "$26.99"
+  },
+  {
+    "number": "#82",
+    "title": "The API Contract",
+    "author": "Maya Krishnan",
+    "price": "$43.49"
+  },
+  {
+    "number": "#83",
+    "title": "Beyond Continuous Integration",
+    "author": "Daniel Carter",
+    "price": "$22.99"
+  },
+  {
+    "number": "#84",
+    "title": "The Reliable Automation Suite",
+    "author": "Elena Brooks",
+    "price": "$39.49"
+  },
+  {
+    "number": "#85",
+    "title": "Engineering Under Pressure",
+    "author": "Kavya Raman",
+    "price": "$18.99"
+  },
+  {
+    "number": "#86",
+    "title": "The Kubernetes Field Notes",
+    "author": "Marcus Reed",
+    "price": "$35.49"
+  },
+  {
+    "number": "#87",
+    "title": "The Art of Test Isolation",
+    "author": "Ananya Iyer",
+    "price": "$14.99"
+  },
+  {
+    "number": "#88",
+    "title": "Deployment Without Drama",
+    "author": "Sofia Bennett",
+    "price": "$31.49"
+  },
+  {
+    "number": "#89",
+    "title": "The Developer's Automation Guide",
+    "author": "Vikram Shah",
+    "price": "$48.99"
+  },
+  {
+    "number": "#90",
+    "title": "Software Engineering Stories",
+    "author": "Naomi Foster",
+    "price": "$27.49"
+  },
+  {
+    "number": "#91",
+    "title": "The REST API Field Manual",
+    "author": "Rohan Kapoor",
+    "price": "$44.99"
+  },
+  {
+    "number": "#92",
+    "title": "The Distributed Data Handbook",
+    "author": "Claire Morgan",
+    "price": "$23.49"
+  },
+  {
+    "number": "#93",
+    "title": "Data Pipelines in Production",
+    "author": "Ethan Cole",
+    "price": "$40.99"
+  },
+  {
+    "number": "#94",
+    "title": "The Modern Browser Tester",
+    "author": "Meera Nair",
+    "price": "$19.49"
+  },
+  {
+    "number": "#95",
+    "title": "Engineering for Visibility",
+    "author": "Adrian Blake",
+    "price": "$36.99"
+  },
+  {
+    "number": "#96",
+    "title": "Playwright Mastery: Advanced Edition",
+    "author": "Tara Wilson",
+    "price": "$15.49"
+  },
+  {
+    "number": "#97",
+    "title": "The Continuous Quality Handbook",
+    "author": "Neil Joseph",
+    "price": "$32.99"
+  },
+  {
+    "number": "#98",
+    "title": "Authentication in Modern Applications",
+    "author": "Priya Menon",
+    "price": "$49.99"
+  },
+  {
+    "number": "#99",
+    "title": "The Automation Strategy Guide",
+    "author": "Lucas Grant",
+    "price": "$28.99"
+  },
+  {
+    "number": "#100",
+    "title": "Building a Culture of Quality",
+    "author": "Aisha Rahman",
+    "price": "$45.49"
+  },
+  {
+    "number": "#101",
+    "title": "The End-to-End Testing Guide",
+    "author": "Arjun Mehta",
+    "price": "$24.99"
+  },
+  {
+    "number": "#102",
+    "title": "APIs Behind the Interface",
+    "author": "Maya Krishnan",
+    "price": "$41.49"
+  },
+  {
+    "number": "#103",
+    "title": "The Failure Engineering Handbook",
+    "author": "Daniel Carter",
+    "price": "$20.99"
+  },
+  {
+    "number": "#104",
+    "title": "Testing the Modern Web",
+    "author": "Elena Brooks",
+    "price": "$37.49"
+  },
+  {
+    "number": "#105",
+    "title": "The Software Architecture Journal",
+    "author": "Kavya Raman",
+    "price": "$16.99"
+  },
+  {
+    "number": "#106",
+    "title": "Cloud Engineering Patterns",
+    "author": "Marcus Reed",
+    "price": "$33.49"
+  },
+  {
+    "number": "#107",
+    "title": "The Automation Troubleshooting Guide",
+    "author": "Ananya Iyer",
+    "price": "$12.99"
+  },
+  {
+    "number": "#108",
+    "title": "Reliable Software Delivery",
+    "author": "Sofia Bennett",
+    "price": "$29.49"
+  },
+  {
+    "number": "#109",
+    "title": "The Test Engineer's Toolkit",
+    "author": "Vikram Shah",
+    "price": "$46.99"
+  },
+  {
+    "number": "#110",
+    "title": "The Psychology of Debugging",
+    "author": "Naomi Foster",
+    "price": "$25.49"
+  },
+  {
+    "number": "#111",
+    "title": "REST Assured in Practice",
+    "author": "Rohan Kapoor",
+    "price": "$42.99"
+  },
+  {
+    "number": "#112",
+    "title": "Designing Distributed Services",
+    "author": "Claire Morgan",
+    "price": "$21.49"
+  },
+  {
+    "number": "#113",
+    "title": "The Data Engineering Playbook",
+    "author": "Ethan Cole",
+    "price": "$38.99"
+  },
+  {
+    "number": "#114",
+    "title": "Browser Automation at Scale",
+    "author": "Meera Nair",
+    "price": "$17.49"
+  },
+  {
+    "number": "#115",
+    "title": "The Observability Playbook",
+    "author": "Adrian Blake",
+    "price": "$34.99"
+  },
+  {
+    "number": "#116",
+    "title": "Testing in Continuous Delivery",
+    "author": "Tara Wilson",
+    "price": "$13.49"
+  },
+  {
+    "number": "#117",
+    "title": "The Secure Testing Handbook",
+    "author": "Neil Joseph",
+    "price": "$30.99"
+  },
+  {
+    "number": "#118",
+    "title": "Identity, Tokens and Trust",
+    "author": "Priya Menon",
+    "price": "$47.49"
+  },
+  {
+    "number": "#119",
+    "title": "The Future of Automation",
+    "author": "Lucas Grant",
+    "price": "$26.99"
+  },
+  {
+    "number": "#120",
+    "title": "Quality Engineering for Everyone",
+    "author": "Aisha Rahman",
+    "price": "$43.49"
+  }
+]
