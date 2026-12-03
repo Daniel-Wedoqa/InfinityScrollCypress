@@ -41,7 +41,72 @@ describe('001InfinityScroll', () => {
   })
   })
 
+ //Find All Books by an Author
+  it('Should find all books by author', () => {
 
+    const authorName = 'Arjun Mehta';
+
+    cy.readFile('cypress/fixtures/books.json').then((books) => {
+
+        const booksByAuthor = books.filter((book) =>
+            book.author === authorName
+        );
+
+        console.log(`Books by ${authorName}:`);
+        console.table(booksByAuthor);
+
+        console.log(`Total books: ${booksByAuthor.length}`);
+    });
+});
+
+// Find the Last Book
+it('find the last book in the catalog', () => {
+cy.readFile('cypress/fixtures/books.json').then((books) => {
+          const lastBook = books[books.length-1];
+        console.log('The last book in the Catalog: ', books.length);
+        console.table(lastBook);
+  })
+})
+
+//Find the 100th book in the catalog
+it('find the 100th book in the catalog', () => {
+cy.readFile('cypress/fixtures/books.json').then((books) => {
+          const hundredthBook = books[99];
+        console.log('The 100th book in the Catalog: ', hundredthBook);
+        console.table(hundredthBook);
+  })
+})
+
+//Find the Most Expensive Book
+it('find the most expensive book in the catalog', () => {
+    cy.readFile('cypress/fixtures/books.json').then((books) => {
+        const mostExpensiveBook = books.reduce((prev, current) => {
+            const prevPrice = parseFloat(prev.price.replace('$', ''));
+            const currentPrice = parseFloat(current.price.replace('$', ''));
+            return (prevPrice > currentPrice) ? prev : current;
+        });
+
+        console.log('The most expensive book in the catalog: ', mostExpensiveBook);
+        console.table(mostExpensiveBook);
+    });
+});
  
+//Find All Books that contains "Automation"
+  it('Should find all books by title contains', () => {
+
+    const searchTerm = 'Automation';
+
+    cy.readFile('cypress/fixtures/books.json').then((books) => {
+
+        const booksBySearchTerm = books.filter((book) =>
+            book.title.includes(searchTerm)
+        );
+
+        console.log(`Books by ${searchTerm}:`);
+        console.table(booksBySearchTerm);
+
+        console.log(`Total books: ${booksBySearchTerm.length}`);
+    });
+});
 
 })
