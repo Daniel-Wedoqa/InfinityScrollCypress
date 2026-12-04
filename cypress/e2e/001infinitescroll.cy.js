@@ -5,6 +5,7 @@ describe('001InfinityScroll', () => {
   const infinityScroll = new InfinityScroll();
 
    beforeEach(() => {
+    cy.viewport(1920, 1080)
     infinityScroll.visit();
   })
 
@@ -93,20 +94,20 @@ it('find the most expensive book in the catalog', () => {
  
 //Find All Books that contains "Automation"
   it('Should find all books by title contains', () => {
-
+    
     const searchTerm = 'Automation';
-
+    
     cy.readFile('cypress/fixtures/books.json').then((books) => {
-
+    
         const booksBySearchTerm = books.filter((book) =>
             book.title.includes(searchTerm)
         );
-
+    
         console.log(`Books by ${searchTerm}:`);
         console.table(booksBySearchTerm);
-
+    
         console.log(`Total books: ${booksBySearchTerm.length}`);
     });
-});
+  });
 
 })
