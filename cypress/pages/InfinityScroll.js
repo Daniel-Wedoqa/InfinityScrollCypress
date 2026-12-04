@@ -122,7 +122,78 @@ getAllBooksData() {
 
 }
 
+searchBooksByAuthor(authorName) {
+
+    return cy.readFile('cypress/fixtures/books.json').then((books) => {
+
+        const booksByAuthor = books.filter((book) =>
+            book.author === authorName
+        );
+
+        console.log(`Books by ${authorName}:`);
+        console.table(booksByAuthor);
+        console.log(`Total books: ${booksByAuthor.length}`);
+
+        return cy.log(`Total books found: ${booksByAuthor.length}`)
+            .then(() => booksByAuthor);
+
+    });
 
 }
 
+getBookByPrice(type = 'highest') {
+
+    return cy.readFile('cypress/fixtures/books.json').then((books) => {
+
+        const sortedBooks = [...books].sort((a, b) => {
+
+            const priceA = parseFloat(a.price.replace('$', ''));
+            const priceB = parseFloat(b.price.replace('$', ''));
+
+            return type === 'highest' ? priceB - priceA : priceA - priceB;
+
+        });
+
+        const book = sortedBooks[0];
+
+        console.log(`${type} priced book:`, book);
+        console.table([book]);
+
+        return cy.log(`${type} priced book: ${book.title}`)
+            .then(() => {
+                return book;
+            });
+
+    });
+
+}
+
+
+
+searchBooksByTerm(searchTerm) {
+
+    return cy.readFile('cypress/fixtures/books.json').then((books) => {
+
+        const booksBySearchTerm = books.filter((book) =>
+            book.title.toLowerCase().includes(searchTerm.toLowerCase())
+        );
+
+        console.table(booksBySearchTerm);
+
+        return cy.log(`Total books found: ${booksBySearchTerm.length}`)
+            .then(() => {
+                return booksBySearchTerm;
+            });
+
+    });
+
+}
+
+
+
+
+}
+
+
 export default InfinityScroll;
+

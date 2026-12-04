@@ -4,13 +4,15 @@ describe('001InfinityScroll', () => {
 
   const infinityScroll = new InfinityScroll();
 
-   beforeEach(() => {
-    cy.viewport(1920, 1080)
-    infinityScroll.visit();
-  })
+  //  beforeEach(() => {
+  //   cy.viewport(1280, 720);
+  //   infinityScroll.visit();
+  // })
 
   //found book by name without of scrolling
   it('Find the Blue Eye book', () => {
+    cy.viewport(1280, 720);
+    infinityScroll.visit();
     
     infinityScroll.findBook('The Blue Eye');
     infinityScroll.getBookDetails('The Blue Eye');
@@ -19,6 +21,8 @@ describe('001InfinityScroll', () => {
 
   //Find book by name and scroll until found
   it('Scroll down to the Playwright Mastery: Advanced Edition', () => {
+    cy.viewport(1280, 720);
+    infinityScroll.visit();
     
       infinityScroll.scrollUntilBookFound('Playwright Mastery: Advanced Edition');
       infinityScroll.getBookDetails('Playwright Mastery: Advanced Edition');
@@ -27,6 +31,8 @@ describe('001InfinityScroll', () => {
 
     // Scroll to the end of the catalog and get all books data
   it('Scroll until the end of the catalog is reached', () => {
+    cy.viewport(1280, 720);
+    infinityScroll.visit();
 
     infinityScroll.scrollUntilEnd();
     infinityScroll.getAllBooksData();
@@ -35,6 +41,8 @@ describe('001InfinityScroll', () => {
 
   //Count All Books
   it('Count all books in the catalog', () => {
+    cy.viewport(1280, 720);
+    infinityScroll.visit();
 
     cy.readFile('cypress/fixtures/books.json').then((books) => {
 
@@ -47,17 +55,18 @@ describe('001InfinityScroll', () => {
 
     const authorName = 'Arjun Mehta';
 
-    cy.readFile('cypress/fixtures/books.json').then((books) => {
+    infinityScroll.searchBooksByAuthor(authorName)
+    // cy.readFile('cypress/fixtures/books.json').then((books) => {
 
-        const booksByAuthor = books.filter((book) =>
-            book.author === authorName
-        );
+    //     const booksByAuthor = books.filter((book) =>
+    //         book.author === authorName
+    //     );
 
-        console.log(`Books by ${authorName}:`);
-        console.table(booksByAuthor);
+    //     console.log(`Books by ${authorName}:`);
+    //     console.table(booksByAuthor);
 
-        console.log(`Total books: ${booksByAuthor.length}`);
-    });
+    //     console.log(`Total books: ${booksByAuthor.length}`);
+    // });
 });
 
 // Find the Last Book
@@ -80,34 +89,35 @@ cy.readFile('cypress/fixtures/books.json').then((books) => {
 
 //Find the Most Expensive Book
 it('find the most expensive book in the catalog', () => {
-    cy.readFile('cypress/fixtures/books.json').then((books) => {
-        const mostExpensiveBook = books.reduce((prev, current) => {
-            const prevPrice = parseFloat(prev.price.replace('$', ''));
-            const currentPrice = parseFloat(current.price.replace('$', ''));
-            return (prevPrice > currentPrice) ? prev : current;
-        });
+    infinityScroll.getBookByPrice('highest');
+    infinityScroll.getBookByPrice('lowest');
 
-        console.log('The most expensive book in the catalog: ', mostExpensiveBook);
-        console.table(mostExpensiveBook);
-    });
+  // cy.readFile('cypress/fixtures/books.json').then((books) => {
+  //       const mostExpensiveBook = books.reduce((prev, current) => {
+  //           const prevPrice = parseFloat(prev.price.replace('$', ''));
+  //           const currentPrice = parseFloat(current.price.replace('$', ''));
+  //           return (prevPrice > currentPrice) ? prev : current;
+  //       });
+
+  //       console.log('The most expensive book in the catalog: ', mostExpensiveBook);
+  //       console.table(mostExpensiveBook);
+  //   });
 });
  
 //Find All Books that contains "Automation"
   it('Should find all books by title contains', () => {
     
     const searchTerm = 'Automation';
+    infinityScroll.searchBooksByTerm(searchTerm);
     
-    cy.readFile('cypress/fixtures/books.json').then((books) => {
-    
-        const booksBySearchTerm = books.filter((book) =>
-            book.title.includes(searchTerm)
-        );
-    
-        console.log(`Books by ${searchTerm}:`);
-        console.table(booksBySearchTerm);
-    
-        console.log(`Total books: ${booksBySearchTerm.length}`);
-    });
+    // cy.readFile('cypress/fixtures/books.json').then((books) => {
+        //     const booksBySearchTerm = books.filter((book) =>
+    //         book.title.includes(searchTerm)
+    //     );
+        //     console.log(`Books by ${searchTerm}:`);
+    //     console.table(booksBySearchTerm);
+        //     console.log(`Total books: ${booksBySearchTerm.length}`);
+    // });
   });
 
 })
